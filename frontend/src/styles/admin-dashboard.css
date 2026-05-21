@@ -1,0 +1,168 @@
+/* Admin Dashboard Animations & Effects */
+
+/* Stat Card Hover Effects */
+.stat-card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.stat-card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    border-color: rgba(15, 76, 129, 0.1);
+}
+
+/* Number Animation */
+.stat-number {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Icon Animation */
+.stat-icon {
+    transition: all 0.3s ease;
+}
+
+.stat-card-hover:hover .stat-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Chart Container Effects */
+.chart-container {
+    transition: all 0.3s ease;
+}
+
+.chart-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid transparent;
+}
+
+.chart-hover:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-color: rgba(15, 76, 129, 0.1);
+}
+
+/* Activities List Effects */
+.activities-container {
+    transition: all 0.3s ease;
+}
+
+.activities-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.activity-item {
+    transition: all 0.2s ease;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    background: transparent;
+}
+
+.activity-item:hover {
+    background: rgba(15, 76, 129, 0.05);
+    transform: translateX(5px);
+    border-left: 3px solid #0f4c81;
+    padding-left: 16px;
+}
+
+/* Loading Animation */
+.loading-enhanced {
+    animation: pulse 1.5s ease-in-out infinite alternate;
+}
+
+/* Keyframe Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    from {
+        opacity: 0.6;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Staggered Animation for Stat Cards */
+.stat-card-hover:nth-child(1) {
+    animation: fadeInUp 0.6s ease-out 0.1s both;
+}
+
+.stat-card-hover:nth-child(2) {
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.stat-card-hover:nth-child(3) {
+    animation: fadeInUp 0.6s ease-out 0.3s both;
+}
+
+.stat-card-hover:nth-child(4) {
+    animation: fadeInUp 0.6s ease-out 0.4s both;
+}
+
+/* Smooth Scrollbar for Activities */
+.activities-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.activities-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.activities-list::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+.activities-list::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Responsive Animations */
+@media (max-width: 768px) {
+    .stat-card-hover:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+    }
+    
+    .chart-hover:hover {
+        transform: translateY(-2px);
+    }
+    
+    .activity-item:hover {
+        transform: translateX(3px);
+    }
+}
+
+/* Enhanced Loading Spinner */
+.spinner-border-sm {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

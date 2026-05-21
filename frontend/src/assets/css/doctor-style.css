@@ -1,0 +1,272 @@
+.doctor-shell {
+    --doctor-primary: #0f4c81;
+    --doctor-accent: #0ea5a4;
+    --doctor-ink: #16324f;
+    --doctor-soft: #eef6ff;
+    --doctor-surface: #ffffff;
+    --doctor-border: #dbe7f3;
+    --doctor-muted: #6b7c93;
+}
+
+.doctor-page-header {
+    background: linear-gradient(135deg, #0f4c81 0%, #1f7bb6 55%, #7cc6d6 100%);
+    border-radius: 28px;
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+.doctor-page-header::after {
+    content: "";
+    position: absolute;
+    inset: auto -60px -80px auto;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.doctor-page-header .eyebrow {
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    opacity: 0.8;
+}
+
+.doctor-stat-card,
+.doctor-panel,
+.doctor-highlight-card,
+.doctor-summary-card,
+.doctor-chart-card {
+    background: var(--doctor-surface);
+    border: 1px solid var(--doctor-border);
+    border-radius: 24px;
+    box-shadow: 0 18px 45px rgba(15, 76, 129, 0.08);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.doctor-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(15, 76, 129, 0.15);
+    border-color: var(--doctor-primary);
+}
+
+.doctor-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 25px 50px rgba(15, 76, 129, 0.12);
+}
+
+.doctor-chart-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(15, 159, 154, 0.05) 0%, transparent 70%);
+    animation: pulse 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(0.8); opacity: 0; }
+    50% { transform: scale(1); opacity: 1; }
+}
+
+.doctor-chart-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 25px 50px rgba(15, 76, 129, 0.15);
+    border-color: var(--doctor-primary);
+}
+
+.doctor-stat-card {
+    min-height: 148px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: 1px solid transparent;
+}
+
+.doctor-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(15, 76, 129, 0.15);
+    border-color: var(--doctor-primary);
+}
+
+.doctor-icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.doctor-soft-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    background: #eef6ff;
+    color: var(--doctor-primary);
+}
+
+.doctor-quick-action {
+    border: 1px solid var(--doctor-border);
+    border-radius: 20px;
+    padding: 1rem 1.1rem;
+    text-decoration: none;
+    color: var(--doctor-ink);
+    background: #fff;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.doctor-quick-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 30px rgba(15, 76, 129, 0.12);
+    border-color: #b8d3ef;
+}
+
+.doctor-section-title {
+    color: var(--doctor-ink);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.doctor-filter-bar {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--doctor-border);
+    border-radius: 22px;
+    padding: 1rem;
+}
+
+.doctor-booking-card {
+    border: 1px solid var(--doctor-border);
+    border-radius: 22px;
+    background: #fff;
+    padding: 1.1rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.doctor-booking-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 32px rgba(15, 76, 129, 0.1);
+}
+
+.doctor-booking-card.is-completed {
+    background: #f6fffb;
+}
+
+.doctor-booking-card.is-pending {
+    background: #fffdf6;
+}
+
+.doctor-booking-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.doctor-group-title {
+    color: var(--doctor-ink);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.doctor-group-title .badge {
+    vertical-align: middle;
+}
+
+.doctor-kv {
+    display: grid;
+    gap: 0.25rem;
+}
+
+.doctor-kv-label {
+    color: var(--doctor-muted);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+}
+
+.doctor-patient-card {
+    border: 1px solid var(--doctor-border);
+    border-radius: 22px;
+    background: #fff;
+    padding: 1rem;
+    height: 100%;
+}
+
+.doctor-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dceeff, #edf8ff);
+    color: var(--doctor-primary);
+    font-size: 1.2rem;
+}
+
+.doctor-empty {
+    border: 1px dashed #bfd3e6;
+    border-radius: 24px;
+    background: #fbfdff;
+    padding: 3rem 1rem;
+    text-align: center;
+    color: var(--doctor-muted);
+}
+
+.doctor-detail-sidebar {
+    background: linear-gradient(180deg, #f5fbff 0%, #ffffff 100%);
+    border: 1px solid var(--doctor-border);
+    border-radius: 24px;
+}
+
+.doctor-note-box {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.doctor-mini-chart-wrap {
+    position: relative;
+    height: 240px;
+}
+
+.doctor-revisit-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.doctor-revisit-badge.is-returning {
+    background: linear-gradient(135deg, #fff1c7, #ffe6a3);
+    color: #9a6700;
+    border: 1px solid #f5d26a;
+}
+
+.doctor-revisit-badge.is-first {
+    background: linear-gradient(135deg, #e6f8f4, #d1f0eb);
+    color: #0f766e;
+    border: 1px solid #9fdfd5;
+}
+
+@media (max-width: 768px) {
+    .doctor-page-header {
+        border-radius: 22px;
+    }
+
+    .doctor-filter-bar {
+        padding: 0.9rem;
+    }
+}
